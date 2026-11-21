@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garant:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=Inter:wght@300;400;500;600&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-serif: 'Cormorant Garant', Georgia, serif;
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --color-cream: #FAF6F0;
+  --color-gold: #C8941A;
+  --color-gold-light: #D4A835;
+  --color-dark: #1E1509;
+  --color-dark-mid: #2C1D0A;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-cream);
+}
+
